@@ -3,6 +3,7 @@ local WHITELIST = {
     2633322,
     3108452,
     0.0,
+    2629682,
 }
 
 local gating = false
